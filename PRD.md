@@ -1,16 +1,3 @@
-# AI Interviewer: Product Requirements Document (Version 1)
-
-> **Instruction to the coding assistant:** Read this whole document, then build everything in it. Do not add features that are not listed. If a small detail is missing, choose the simplest option and leave a short comment in the code saying what you chose.
-
-**Build rules (apply to all code):**
-
-- The person who maintains this app is a final-year student who has never written code. Keep it simple.
-- Python 3.10 or newer. Keep application code class-free and use plain functions and dictionaries.
-- Keep application modules focused and functions short (about 30 lines at most). Tests may use standard test classes.
-- Put a short plain-English comment above every function and above every step that is not obvious.
-- Interview error text comes from section 11 (error IDs E1 to E14). Use the exact wording; auth forms use the validation messages listed there.
-- The app must never show a Python traceback to the user. Handle expected storage and input errors and show the matching friendly message.
-- Technical API details (web addresses, field names) are in **Appendix A** at the end, so the main document stays readable aloud.
 
 ---
 
